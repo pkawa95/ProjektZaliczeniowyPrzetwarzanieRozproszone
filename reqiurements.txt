@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+flask
+sqlalchemy
+passlib[bcrypt]
+python-jose
+httpx
+pydantic
+requests

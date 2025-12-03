@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="text-center">
+    <h1 class="mb-4">System zarządzania zadaniami studenta</h1>
+
+    <p class="lead">
+        Aplikacja demonstracyjna mikroserwisów: <strong>autoryzacja</strong>, <strong>zadania</strong>,
+        <strong>przedmioty</strong>, <strong>logi systemowe</strong>.
+    </p>
+
+    {% if not token %}
+        <a class="btn btn-primary btn-lg mt-3" href="{{ url_for('login') }}">Zaloguj się</a>
+        <a class="btn btn-secondary btn-lg mt-3" href="{{ url_for('register') }}">Zarejestruj konto</a>
+    {% endif %}
+</div>
+{% endblock %}
